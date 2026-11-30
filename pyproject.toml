@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alerttrim"
+version = "0.1.0"
+description = "Zero-dependency Python CLI that deduplicates noisy alert bursts and ranks high-signal incidents."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+alerttrim = "alerttrim.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["alerttrim*"]
